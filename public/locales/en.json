@@ -1,0 +1,598 @@
+{
+  "auth": {
+    "sign-in": {
+      "title": "Welcome back",
+      "description": "Sign in to continue to your Kisti AI account.",
+      "action": "Sign in",
+      "switchPrompt": "New to Kisti AI?",
+      "switchAction": "Create an account",
+      "success": "Signed in. Your profile has been saved on this device."
+    },
+    "sign-up": {
+      "title": "Create your account",
+      "description": "Use your email address to get started with Kisti AI.",
+      "action": "Create account",
+      "switchPrompt": "Already have an account?",
+      "switchAction": "Sign in",
+      "success": "Account created. Your profile has been saved on this device."
+    },
+    "email": "Email address",
+    "password": "Password",
+    "submitting": "Please wait...",
+    "requestError": "We couldn't complete your request. Please try again.",
+    "tokenError": "The authentication response did not include a JWT.",
+    "profileError": "Your account was authenticated, but we couldn't load your profile.",
+    "firstName": "First name",
+    "lastName": "Last name",
+    "confirmPassword": "Confirm password",
+    "firstNameRequired": "First name is required.",
+    "emailInvalid": "Enter a valid email address.",
+    "passwordWeak": "Password doesn't meet all the requirements below.",
+    "passwordMismatch": "Passwords do not match.",
+    "passwordRules": {
+      "length": "At least 8 characters",
+      "uppercase": "One uppercase letter",
+      "lowercase": "One lowercase letter",
+      "number": "One number",
+      "symbol": "One special character"
+    },
+    "methodLabel": "Choose how to continue",
+    "methods": {
+      "email": "Email",
+      "whatsapp": "WhatsApp"
+    },
+    "termsRequired": "Please accept the Terms of Service and Privacy Policy.",
+    "terms": {
+      "prefix": "I agree to the",
+      "terms": "Terms of Service",
+      "and": "and",
+      "privacy": "Privacy Policy"
+    },
+    "whatsapp": {
+      "phone": "WhatsApp number",
+      "phoneHint": "Include your country code, e.g. +91.",
+      "phoneInvalid": "Enter a valid phone number including the country code, e.g. +919876543210.",
+      "sendCode": "Send code on WhatsApp",
+      "code": "Verification code",
+      "codeSent": "We sent a 6-digit code to {phone} on WhatsApp.",
+      "codeInvalid": "Enter the 6-digit code we sent you.",
+      "changePhone": "Change number",
+      "resend": "Resend code",
+      "resendIn": "Resend in {time}"
+    }
+  },
+  "workspace": {
+    "title": "Choose a workspace",
+    "description": "Select the workspace you want to use.",
+    "label": "Workspace",
+    "placeholder": "Select a workspace",
+    "loading": "Loading workspaces...",
+    "empty": "No workspaces were found for this account.",
+    "continue": "Continue",
+    "number": "Workspace {number}",
+    "create": {
+      "label": "Create a workspace",
+      "placeholder": "Company or team name",
+      "action": "Create workspace",
+      "submitting": "Creating workspace...",
+      "required": "Workspace name is required.",
+      "tooLong": "Workspace name cannot be more than 50 characters.",
+      "error": "We couldn't create the workspace. Please try again."
+    }
+  },
+  "tools": {
+    "title": "Choose a tool",
+    "description": "Select a tool to continue.",
+    "workspace": "Workspace",
+    "changeWorkspace": "Change workspace",
+    "googleBusinessProfile": {
+      "title": "Google Business Profile",
+      "description": "Manage your Google Business Profile presence."
+    },
+    "instagramAutoResponder": {
+      "title": "Instagram Auto Responder",
+      "description": "Manage automated responses to Instagram messages."
+    },
+    "funnels": {
+      "title": "Funnels",
+      "description": "Build and manage your sales funnels."
+    },
+    "workflow": {
+      "title": "Workflow",
+      "description": "Automate your business workflows."
+    },
+    "campaign": {
+      "title": "Campaign",
+      "description": "Create and manage marketing campaigns."
+    },
+    "messenger": {
+      "title": "Messenger",
+      "description": "Manage your Messenger conversations."
+    },
+    "calendly": {
+      "title": "Calendly",
+      "description": "Manage bookings and scheduling with Calendly."
+    },
+    "facebook": {
+      "title": "Facebook",
+      "description": "Manage your Facebook presence."
+    },
+    "zoom": {
+      "title": "Zoom",
+      "description": "Manage your Zoom meetings."
+    },
+    "leadForms": {
+      "title": "Lead Forms",
+      "description": "Create forms that capture and qualify new leads."
+    },
+    "websiteBuilder": {
+      "title": "Website Builder",
+      "description": "Design and publish websites for your business."
+    },
+    "recordedWebinars": {
+      "title": "Recorded Webinars",
+      "description": "Host and share on-demand webinar recordings."
+    },
+    "productDemos": {
+      "title": "Product Demos",
+      "description": "Create and share product demos with prospects."
+    },
+    "aiPostings": {
+      "title": "AI and Postings",
+      "description": "Generate and schedule social posts with AI."
+    },
+    "socialCards": {
+      "title": "Social Cards",
+      "description": "Design share images for social media and link previews."
+    }
+  },
+  "toolPage": {
+    "back": "Back to tools",
+    "notFound": "This tool could not be found.",
+    "workspace": "Workspace",
+    "googleBusinessProfile": {
+      "description": "Your Google Business Profile tool is ready to open."
+    },
+    "instagramAutoResponder": {
+      "description": "Your Instagram Auto Responder tool is ready to open."
+    },
+    "funnels": {
+      "description": "Your Funnels tool is ready to open."
+    },
+    "workflow": {
+      "description": "Your Workflow tool is ready to open."
+    },
+    "campaign": {
+      "description": "Your Campaign tool is ready to open."
+    },
+    "messenger": {
+      "description": "Your Messenger tool is ready to open."
+    },
+    "calendly": {
+      "description": "Your Calendly tool is ready to open."
+    },
+    "facebook": {
+      "description": "Your Facebook tool is ready to open."
+    },
+    "zoom": {
+      "description": "Your Zoom tool is ready to open."
+    },
+    "leadForms": {
+      "description": "Your Lead Forms tool is ready to open."
+    },
+    "websiteBuilder": {
+      "description": "Your Website Builder tool is ready to open."
+    },
+    "recordedWebinars": {
+      "description": "Your Recorded Webinars tool is ready to open."
+    },
+    "productDemos": {
+      "description": "Your Product Demos tool is ready to open."
+    },
+    "aiPostings": {
+      "description": "Your AI and Postings tool is ready to open."
+    },
+    "socialCards": {
+      "description": "Your Social Cards tool is ready to open."
+    }
+  },
+  "header": {
+    "why": "Why Kisti AI",
+    "how": "How it works",
+    "who": "Who it’s for",
+    "methodology": "Our Method",
+    "pricing": "Pricing and Plans",
+    "signIn": "Sign in",
+    "bookDemo": "Book a Demo",
+    "language": {
+      "en": "English",
+      "selectAria": "Select language"
+    },
+    "features": "Features",
+    "faq": "FAQ",
+    "usecases": "Use cases"
+  },
+  "footer": {
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Use",
+    "contact": "Contact",
+    "copyright": "© 2026 Kisti AI. All rights reserved."
+  },
+  "leadForm": {
+    "title": "Get in touch",
+    "description": "Tell us what you'd like your AI agent to do and we'll be in touch soon.",
+    "label": {
+      "firstName": "First Name",
+      "lastName": "Last Name",
+      "email": "Email",
+      "companyName": "Institute / Organization",
+      "phone": "Phone Number",
+      "lookingFor": "What are you looking for?"
+    },
+    "placeholder": {
+      "firstName": "Alex",
+      "lastName": "Taylor",
+      "email": "alex@example.com",
+      "companyName": "Sunrise Academy",
+      "phone": "+91 98765 43210",
+      "lookingFor": "e.g. an agent that answers admission enquiries on WhatsApp"
+    },
+    "validation": {
+      "firstName": "First name is required",
+      "lastName": "Last name is required",
+      "emailRequired": "Email is required",
+      "emailInvalid": "Please enter a valid email address",
+      "companyName": "Institute or organization is required",
+      "phone": "Phone number is required",
+      "lookingFor": "Please tell us briefly what you need help with"
+    },
+    "toast": {
+      "successTitle": "Thank you!",
+      "successDesc": "We’ve received your request and will be in touch soon.",
+      "errorTitle": "Something went wrong",
+      "errorDesc": "We couldn’t submit the form. Please try again or contact us directly."
+    },
+    "submit": "Submit",
+    "sending": "Sending..."
+  },
+  "calendly": {
+    "title": "Book a demo",
+    "closeAria": "Close",
+    "iframeTitle": "Book a Kisti AI demo"
+  },
+  "home": {
+    "seo": {
+      "title": "Kisti AI – Build AI Agents for Schools, Coaching Institutes & Clinics",
+      "description": "Kisti AI lets anyone create an AI agent trained on their own knowledge — no coding. Answer admission enquiries, solve student doubts, book appointments and follow up with leads 24/7 on WhatsApp, your website and social channels.",
+      "keywords": "AI agent builder, no-code AI agent, AI chatbot for schools, AI for coaching institutes, AI receptionist for clinics, admission enquiry chatbot, AI tutor, WhatsApp AI agent, healthcare AI assistant, education AI assistant"
+    },
+    "hero": {
+      "eyebrow": "No-code AI agents for education, healthcare and experts",
+      "title": "Turn your expertise into an AI agent that never sleeps",
+      "subtitle": "Kisti AI lets any school, coaching institute, clinic or expert build an AI agent trained on their own knowledge. It answers questions, captures enquiries and books appointments on WhatsApp, your website and social channels — around the clock.",
+      "primaryCta": "Create your agent free",
+      "secondaryCta": "Talk to us",
+      "note": "Launch your first agent in minutes. No coding, no prompt engineering.",
+      "worksWith": "Meet your students, parents and patients where they already are",
+      "chat": {
+        "aria": "Example conversation with a Kisti AI agent",
+        "agent": "Sunrise Academy Assistant",
+        "status": "Online · replies instantly",
+        "q": "Is there still a seat in the JEE weekend batch? And what are the fees?",
+        "a": "Yes! 6 seats are left in the Saturday–Sunday batch starting 5 January. Fees are ₹48,000 for the year, payable in 3 instalments. Shall I book a free counselling call for you?"
+      }
+    },
+    "platforms": {
+      "0": "WhatsApp",
+      "1": "Website chat",
+      "2": "Instagram",
+      "3": "Facebook Messenger",
+      "4": "Zoom & Calendly"
+    },
+    "problem": {
+      "eyebrow": "Sound familiar?",
+      "title": "The same questions, every day — and never enough hands to answer them",
+      "pains": {
+        "0": "Admission and fee enquiries pour in after office hours and go cold by morning.",
+        "1": "Teachers spend evenings answering the same doubts on WhatsApp instead of teaching.",
+        "2": "Front-desk staff juggle calls, walk-ins and appointment registers all at once.",
+        "3": "Your best knowledge lives in PDFs, notes and people’s heads — not where students and patients can reach it."
+      },
+      "resolutionTitle": "Put your knowledge to work, 24/7.",
+      "resolution": "Kisti AI turns what you already know — your syllabus, FAQs, fee structures and procedures — into an AI agent that answers instantly, in your voice, and hands off to your team when a human is needed."
+    },
+    "features": {
+      "eyebrow": "Everything you need",
+      "title": "Build, train and launch an AI agent — without writing a line of code",
+      "subtitle": "Each step is guided, so a principal, a coach or a doctor can do it as easily as a developer.",
+      "alternativeLabel": "Replaces",
+      "builder": {
+        "eyebrow": "No-code agent builder",
+        "title": "Describe the job. Kisti AI builds the agent.",
+        "desc": "Pick a template or start from scratch. Give your agent a name, a role and a personality, and decide what it should and shouldn’t talk about.",
+        "bullets": {
+          "0": "Ready-made templates for admissions, tutoring, reception and more",
+          "1": "Set the tone — warm, formal or playful — to match your institute",
+          "2": "Define guardrails so the agent stays on-topic",
+          "3": "Test it in a live preview before anyone else sees it"
+        },
+        "alternatives": "custom chatbot development, rigid rule-based bots"
+      },
+      "knowledge": {
+        "eyebrow": "Train on your knowledge",
+        "title": "Your content becomes its expertise",
+        "desc": "Upload the material you already have and your agent learns from it. Answers stay grounded in your content, not generic internet guesses.",
+        "bullets": {
+          "0": "Add PDFs, documents, syllabi, prospectuses and price lists",
+          "1": "Import pages from your website in one click",
+          "2": "Add FAQs and policies as simple question–answer pairs",
+          "3": "Update anything, any time — the agent learns instantly"
+        },
+        "alternatives": "printed FAQs, repeating the same answers by hand"
+      },
+      "channels": {
+        "eyebrow": "Answer everywhere",
+        "title": "One agent on every channel your audience uses",
+        "desc": "Deploy the same agent on WhatsApp, your website, Instagram and Facebook Messenger — so every question gets the same accurate answer, instantly.",
+        "bullets": {
+          "0": "Website chat widget with a single line of code",
+          "1": "WhatsApp, Instagram and Messenger conversations in one inbox",
+          "2": "Replies in English, Hindi and many more languages",
+          "3": "Points people to the exact source document when useful"
+        },
+        "alternatives": "separate staff for each channel, missed DMs"
+      },
+      "actions": {
+        "eyebrow": "Capture leads & book appointments",
+        "title": "From question to enrolment — or appointment — in one chat",
+        "desc": "Your agent doesn’t just answer. It collects details, books counselling sessions or consultations, and passes warm leads to your team with the full conversation attached.",
+        "bullets": {
+          "0": "Capture name, phone, class or concern as part of the chat",
+          "1": "Book demos, counselling calls and appointments via Calendly or Zoom",
+          "2": "Hand over to a human instantly when the agent is unsure",
+          "3": "Send leads straight into your CRM and follow-up workflows"
+        },
+        "alternatives": "call-back registers, spreadsheets, missed calls"
+      },
+      "insights": {
+        "eyebrow": "Insights",
+        "title": "See what your audience really wants to know",
+        "desc": "Every conversation becomes data. Spot the most-asked questions, find gaps in your content, and watch enquiries turn into admissions and appointments.",
+        "bullets": {
+          "0": "Conversation, resolution and lead dashboards",
+          "1": "Top questions and topics, updated daily",
+          "2": "Flags questions the agent couldn’t answer, so you can teach it",
+          "3": "Full transcripts for quality checks"
+        },
+        "alternatives": "guesswork, manual call logs"
+      }
+    },
+    "mock": {
+      "builderName": "Admission Counsellor",
+      "builderOrg": "Sunrise Academy · Template: Admissions",
+      "builderLive": "Live",
+      "builderRole": "Role",
+      "builderRoleValue": "Answer course, fee & batch questions",
+      "builderTone": "Tone",
+      "builderToneValue": "Warm · Encouraging",
+      "builderLanguages": "Languages",
+      "builderLanguagesValue": "English, हिन्दी",
+      "builderHandoff": "Hand off to",
+      "builderHandoffValue": "Counselling team",
+      "kbTitle": "Knowledge sources",
+      "kbSource0": "Prospectus 2026-27.pdf",
+      "kbMeta0": "42 pages",
+      "kbSource1": "Fee structure & scholarships",
+      "kbMeta1": "18 Q&A pairs",
+      "kbSource2": "sunriseacademy.in/courses",
+      "kbMeta2": "12 web pages",
+      "kbSource3": "Physics – Class 11 notes",
+      "kbMeta3": "9 chapters",
+      "kbTrained": "Trained",
+      "chatUser": "Aarav · Class 11",
+      "chatChannel": "via WhatsApp",
+      "chatQuestion": "Why does a ball thrown upwards have zero velocity at the top but still accelerate?",
+      "chatReply": "Great question! At the top, velocity is 0 for an instant — but gravity never switches off, so acceleration stays 9.8 m/s² downward. That’s why the ball immediately starts falling back.",
+      "chatSource": "Source: Physics – Class 11 notes, Ch. 3",
+      "bookTitle": "Appointment booked",
+      "bookDetail": "Booked by City Care Clinic’s receptionist agent · Website chat",
+      "bookNameLabel": "Patient",
+      "bookName": "Priya Sharma",
+      "bookSlotLabel": "Slot",
+      "bookSlot": "Thu, 11:30 AM · Dr. Mehta",
+      "bookHandoff": "Insurance question forwarded to the front desk with full chat history",
+      "insightsChats": "Conversations",
+      "insightsResolved": "Answered by agent",
+      "insightsLeads": "Leads captured",
+      "insightsWeek": "Weekly conversations · last 8 weeks",
+      "insightsTopicsLabel": "Top topics:",
+      "insightsTopic0": "Fees",
+      "insightsTopic1": "Batch timings",
+      "insightsTopic2": "Scholarships"
+    },
+    "more": {
+      "eyebrow": "And much more",
+      "title": "Everything else your agent needs to do its job well",
+      "items": {
+        "languages": {
+          "title": "Multilingual by default",
+          "desc": "Your agent understands and replies in English, Hindi and many regional and global languages."
+        },
+        "handoff": {
+          "title": "Human handoff",
+          "desc": "When a question needs a person, the agent loops in your team with the full conversation."
+        },
+        "followups": {
+          "title": "Reminders & follow-ups",
+          "desc": "Send fee reminders, class updates and appointment reminders automatically."
+        },
+        "embed": {
+          "title": "Embed anywhere",
+          "desc": "Add the chat widget to any website or landing page with one line of code."
+        },
+        "workspaces": {
+          "title": "Workspaces for every branch",
+          "desc": "Run separate agents for each campus, clinic or brand from one account."
+        },
+        "security": {
+          "title": "Your data stays yours",
+          "desc": "Your content is used to power your agents and is never shared with other customers."
+        }
+      }
+    },
+    "usecases": {
+      "eyebrow": "Use cases",
+      "title": "Agents you can launch today",
+      "subtitle": "Start from a template built for your sector, then make it your own.",
+      "items": {
+        "admissions": {
+          "sector": "Schools",
+          "title": "Admission Counsellor",
+          "desc": "Answers questions about admissions, eligibility, fees and transport, and books campus visits.",
+          "example": "What documents do I need for Class 1 admission?"
+        },
+        "tutor": {
+          "sector": "Coaching",
+          "title": "24/7 Doubt Solver",
+          "desc": "Explains concepts step by step from your own notes, so students get help the moment they’re stuck.",
+          "example": "Can you explain Newton’s third law with an example?"
+        },
+        "parents": {
+          "sector": "Schools",
+          "title": "Parent Helpdesk",
+          "desc": "Handles timetables, holidays, fee due dates and circulars, and sends reminders automatically.",
+          "example": "When is the last date to pay the second-term fee?"
+        },
+        "course": {
+          "sector": "Coaching & experts",
+          "title": "Course Advisor",
+          "desc": "Recommends the right batch or programme for each learner and captures the lead for your team.",
+          "example": "I’m in Class 10 — which NEET foundation batch suits me?"
+        },
+        "reception": {
+          "sector": "Healthcare",
+          "title": "Clinic Receptionist",
+          "desc": "Shares doctor availability, timings and directions, and books or reschedules appointments.",
+          "example": "Is Dr. Mehta available on Thursday morning?"
+        },
+        "patient": {
+          "sector": "Healthcare",
+          "title": "Patient Information Assistant",
+          "desc": "Explains procedures, preparation steps and clinic policies — and refers clinical questions to your doctors.",
+          "example": "Do I need to fast before my blood test?"
+        }
+      }
+    },
+    "how": {
+      "eyebrow": "How it works",
+      "title": "Your AI agent, live in three steps",
+      "steps": {
+        "0": {
+          "title": "Create your agent",
+          "desc": "Choose a template or describe what you need. Name it, set its role and tone."
+        },
+        "1": {
+          "title": "Train it on your knowledge",
+          "desc": "Upload documents, add your website and FAQs. Test answers in a live preview."
+        },
+        "2": {
+          "title": "Go live everywhere",
+          "desc": "Connect WhatsApp, your website and social channels. Watch the enquiries get answered."
+        }
+      }
+    },
+    "who": {
+      "eyebrow": "Who it’s for",
+      "title": "Built for people whose knowledge others depend on",
+      "items": {
+        "schools": {
+          "title": "Schools",
+          "desc": "Admissions, parent queries and announcements — handled instantly, all year round."
+        },
+        "coaching": {
+          "title": "Coaching institutes",
+          "desc": "Convert more enquiries and give every student a tutor that’s always available."
+        },
+        "healthcare": {
+          "title": "Clinics & hospitals",
+          "desc": "Free up the front desk with an agent that books appointments and answers patient FAQs."
+        },
+        "experts": {
+          "title": "Teachers, doctors & consultants",
+          "desc": "Package your expertise into an agent that serves your audience while you focus on your work."
+        }
+      }
+    },
+    "compare": {
+      "eyebrow": "Why Kisti AI",
+      "title": "One agent instead of an overflowing to-do list",
+      "subtitle": "Most institutes rely on extra staff, long hours and missed calls to keep up. Kisti AI handles the repetitive work so your people can focus on teaching and care.",
+      "colTask": "What you need",
+      "colUsual": "The usual way",
+      "colKisti": "With Kisti AI",
+      "rows": {
+        "0": {
+          "task": "Answer enquiries at 11 PM",
+          "usual": "Wait until the office opens"
+        },
+        "1": {
+          "task": "Solve student doubts after class",
+          "usual": "Teachers on WhatsApp all evening"
+        },
+        "2": {
+          "task": "Book appointments and counselling calls",
+          "usual": "Phone calls and paper registers"
+        },
+        "3": {
+          "task": "Follow up with every lead",
+          "usual": "Spreadsheets and manual calls"
+        },
+        "4": {
+          "task": "Reply in the visitor’s language",
+          "usual": "Separate staff for each language"
+        }
+      },
+      "included": "Automated"
+    },
+    "faq": {
+      "eyebrow": "FAQ",
+      "title": "Frequently asked questions",
+      "items": {
+        "0": {
+          "q": "Do I need technical skills to build an agent?",
+          "a": "No. If you can fill in a form and upload a PDF, you can build an agent. Templates give you a head start, and the live preview lets you test before going live."
+        },
+        "1": {
+          "q": "What can I train my agent on?",
+          "a": "PDFs, documents, syllabi, prospectuses, price lists, pages from your website and your own question–answer pairs. You can add or update content at any time."
+        },
+        "2": {
+          "q": "How do I stop the agent from giving wrong answers?",
+          "a": "Agents answer from the content you provide and stay within the topics you allow. When an agent isn’t sure, it says so and hands the conversation to your team instead of guessing."
+        },
+        "3": {
+          "q": "Which channels and languages are supported?",
+          "a": "Your agent can run on your website, WhatsApp, Instagram and Facebook Messenger, and it can reply in English, Hindi and many other languages."
+        },
+        "4": {
+          "q": "Is Kisti AI suitable for clinics and hospitals?",
+          "a": "Yes, for front-desk work: appointments, timings, directions, preparation instructions and general FAQs. Agents are not a substitute for medical advice — clinical questions are referred to your doctors."
+        },
+        "5": {
+          "q": "Can I run separate agents for different branches or courses?",
+          "a": "Yes. Use workspaces to keep each campus, clinic or brand separate, and create as many agents as you need within each one."
+        },
+        "6": {
+          "q": "How do I get started?",
+          "a": "Create your agent for free, or book a call and we’ll help you set up your first agent with your own content."
+        }
+      }
+    },
+    "cta": {
+      "title": "Ready to put your expertise on autopilot?",
+      "desc": "Create your first AI agent for free, or book a call and we’ll build it with you.",
+      "primary": "Create your agent free",
+      "secondary": "Book a free call"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "projects": {
+    "default": "fab-builder-dr-1"
+  },
+  "targets": {
+    "fab-builder-dr-1": {
+      "hosting": {
+        "kishtiai-website-dr1": [
+          "kishtiai-website-dr1"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}
