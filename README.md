@@ -23,7 +23,9 @@ npm run build      # static export to ./out (+ sitemap)
 
 CMS pages (privacy, terms and anything else) come from PagePilot tenant `6b18555fe672a80960afdddb`
 and are prerendered at build time through `src/app/[...slug]/page.tsx`.
-Rebuild after publishing a page in PagePilot.
+Pages published after the last deploy are loaded in the browser by `src/app/not-found.tsx` (exported as `404.html`),
+which shows the 404 message only when PagePilot has no page for the URL. They are sent with HTTP status 404 until the
+next deploy prerenders them, so redeploy when a page needs to be indexed by search engines.
 
 ## Before launch
 

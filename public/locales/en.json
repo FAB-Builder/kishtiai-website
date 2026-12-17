@@ -1,4 +1,9 @@
 {
+  "notFound": {
+    "title": "Page not found",
+    "description": "The page you are looking for doesn’t exist or may have moved.",
+    "action": "Back to home"
+  },
   "auth": {
     "sign-in": {
       "title": "Welcome back",
